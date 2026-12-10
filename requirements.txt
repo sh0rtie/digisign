@@ -1,0 +1,6 @@
+flask>=3.0
+waitress>=3.0
+icalendar>=6.0
+recurring-ical-events>=3.0
+tzdata
+ 

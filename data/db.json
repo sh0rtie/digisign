@@ -1,0 +1,51 @@
+{
+  "videos": [
+    {
+      "id": "7dc0dde2",
+      "kind": "youtube",
+      "ref": "_jjjE3kKu0k",
+      "enabled": true,
+      "title": "Benkpress | Trening med Olympiatoppen"
+    },
+    {
+      "id": "d067b390",
+      "kind": "youtube",
+      "ref": "Bbhw-KYmHm0",
+      "enabled": true,
+      "title": "Skulderpress | Trening med Olympiatoppen"
+    },
+    {
+      "id": "ba617a3f",
+      "kind": "youtube",
+      "ref": "Xp4rZGtsIf8",
+      "enabled": true,
+      "title": "Knebøy | Trening med Olympiatoppen"
+    },
+    {
+      "id": "3e60907c",
+      "kind": "youtube",
+      "ref": "T_9X97-Puus",
+      "enabled": true,
+      "title": "Hangups | Trening med Olympiatoppen"
+    }
+  ],
+  "messages": [
+    {
+      "id": "2c57000f",
+      "title": "God trening!",
+      "text": "Husk å vask apparatene etter deg! :-)",
+      "start": "2026-12-10",
+      "end": "2026-12-31",
+      "seconds": 10
+    }
+  ],
+  "schedule": "Mandag: 00:00 test\r\nTirsdag: 00:00 test",
+  "schedule_seconds": 20,
+  "shuffle": false,
+  "calendar_url": "https://calendar.google.com/calendar/ical/ee7b4a485355b810c7c7340cd1cb3eba021e2ff13bdee3c01ac56d616807c57e%40group.calendar.google.com/private-a9ac2b2c03dc434992ba6db7c5eba476/basic.ics",
+  "calendar_days": 3,
+  "logo_file": "71c46084.png",
+  "logo_pos": "bottom-right",
+  "logo_transparency": 50,
+  "logo_size": 22
+}
